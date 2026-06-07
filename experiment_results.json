@@ -1,0 +1,32 @@
+{
+    "baseline": {
+        "final_train_loss": 2.2269673347473145,
+        "final_val_loss": 2.2493948936462402,
+        "min_val_loss": 2.2493948936462402,
+        "step_time_avg_ms": 1584.140001980583
+    },
+    "lr_low": {
+        "final_train_loss": 2.4184885025024414,
+        "final_val_loss": 2.394019365310669,
+        "min_val_loss": 2.394019365310669,
+        "step_time_avg_ms": 1594.2238434813075
+    },
+    "layers_12": {
+        "final_train_loss": 2.2064049243927,
+        "final_val_loss": 2.2215349674224854,
+        "min_val_loss": 2.2215349674224854,
+        "step_time_avg_ms": 3114.6347815530344
+    },
+    "no_dropout": {
+        "final_train_loss": 2.144618511199951,
+        "final_val_loss": 2.156987428665161,
+        "min_val_loss": 2.156987428665161,
+        "step_time_avg_ms": 1236.5987725126415
+    },
+    "no_layernorm": {
+        "final_train_loss": 2.408247947692871,
+        "final_val_loss": 2.4086191654205322,
+        "min_val_loss": 2.4086191654205322,
+        "step_time_avg_ms": 1525.597629690529
+    }
+}
